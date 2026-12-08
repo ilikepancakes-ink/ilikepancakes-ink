@@ -13,8 +13,7 @@
 
 ---
 ### Contact me!
-[email](mailto:whatsgoodiegang@ilikepancakes.ink)
-[discord](https://discord.com/users/1141746562922459136)
+to contact me, i almost only use XMPP so contact@xmpp.ilikepancakes.ink
 ---
 
 
